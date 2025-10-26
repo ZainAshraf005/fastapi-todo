@@ -1,0 +1,48 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# ---- Virtual Environment ----
+venv/
+env/
+.venv/
+ENV/
+
+# ---- IDE & Editor ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Byte-compiled / cache ----
+*.pyc
+*.pkl
+*.egg-info/
+dist/
+build/
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Environment & Config ----
+.env
+*.env
+
+# ---- Migrations ----
+migrations/__pycache__/
+alembic/__pycache__/
+alembic/versions/__pycache__/
+*.bak
+
+# ---- Test and coverage ----
+.coverage
+pytest_cache/
+htmlcov/
+
+# ---- FastAPI specific ----
+*.db-journal
